@@ -1,0 +1,26 @@
+{
+  "id": "./",
+  "name": "Diamond Days Painting Studio",
+  "short_name": "Diamond Days",
+  "description": "A softball-themed coloring studio with 20 original illustrations.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f3f6f4",
+  "theme_color": "#237f80",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
